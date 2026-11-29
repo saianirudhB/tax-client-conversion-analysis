@@ -89,4 +89,4 @@ run_pipeline.py            runs everything in order
 ```
 
 Saianirudh Boorla
-[LinkedIn](https://www.linkedin.com/in/sai-anirudh-boorla/)
+[LinkedIn](https://www.linkedin.com/in/sai-anirudh-boorla-17a110142/)
