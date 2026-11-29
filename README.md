@@ -1,8 +1,8 @@
 # Tax Client Conversion and Pricing Analysis
 
-I worked as a USA Tax Analyst for just over 3 years. A big part of my job was tracking leads after we sent them a draft return: did they pay us, go to another firm, or stop replying? I also made the yearly client and revenue reports for my manager and compared our prices with other firms.
+I worked as a Data Analyst at a US tax services firm for just over 3 years. A big part of my job was tracking leads after we sent them a draft return: did they pay us, go to another firm, or stop replying? I also made the yearly client and revenue reports for my manager in Power BI, Tableau and Excel, and compared our prices with other firms.
 
-This project rebuilds that kind of analysis using Python and SQL, which I mostly did in Excel back then.
+This project rebuilds that kind of analysis using Python and SQL.
 
 The data here is synthetic. I wrote a script (`src/generate_data.py`) that creates it, so no real client data is used. I based the structure on how our process worked: leads are split between calling teams, every lead gets a draft, and the outcome is paid, lost to a competitor, no response, or referred to a partner firm.
 
